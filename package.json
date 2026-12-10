@@ -1,0 +1,27 @@
+{
+  "name": "animapo-modular-api",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Animapo homepage, search, genre, status and series scraping API",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check config/anikoto.config.js && node --check utils/scraper.utils.js && node --check extractors/anime-list.extractor.js && node --check extractors/home.extractor.js && node --check extractors/genre.extractor.js && node --check extractors/status.extractor.js && node --check extractors/search.extractor.js && node --check extractors/series.extractor.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.112.3",
+    "axios": "^1.18.1",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.0",
+    "helmet": "^8.3.0",
+    "pg": "^8.23.0"
+  }
+}
